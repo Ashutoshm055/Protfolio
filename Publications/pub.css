@@ -398,7 +398,7 @@ main.container {
 }
 
 .search-wrap > input {
-  border: #33333367 0.001px solid;
+  border: #33333367 0.01px solid;
 }
 
 .bibsearch-form-input {
